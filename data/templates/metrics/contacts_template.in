@@ -1,0 +1,21 @@
+parm --TOPOPATH--
+trajin --TRAJPATH-- --START-- --END-- --STRIDE--
+reference --REFPATH-- --REFFRAME-- [ref]
+
+nativecontacts \
+noimage \
+--MASK1-- --MASK2-- \   
+name --NAME-- \
+distance --DISTANCE-- \
+ref [ref] \
+savenonnative \
+out --DATPATH--_cont_frames.dat \
+mindist maxdist \  
+writecontacts --DATPATH--_cont_atms.dat \
+series seriesout --DATPATH--_cont_atms_series_nat.dat \
+seriesnnout --DATPATH--_cont_atms_series_nonnat.dat \
+resout --DATPATH--_cont_ress.dat \
+resseries present resseriesout --DATPATH--_cont_ress_series.dat \
+contactpdb --DATPATH--_cont_pdb_nat.pdb \
+map mapout --DATPATH--_cont_resmap.gnu \
+nncontactpdb --DATPATH--_cont_pdb_nonnat.pdb \

@@ -1,0 +1,14 @@
+Roe & Brooks (2020) J. Chem. Phys. 153, 054123 -- step 7: continued relaxation of large molecules (NPT)
+Continues from step 6 (an MD stage), so this restarts with step 6's final
+velocities (ntx=5, irest=1). The restraint reference structure is still
+step 5's coordinates, not step 6's -- see the driver script's -ref argument.
+ &cntrl
+  imin=0, ntx=5, irest=1,
+  temp0=$temp,
+  ntt=3, gamma_ln=5.0,
+  ntp=1, barostat=2,
+  ntb=2, ntc=2, ntf=2, iwrap=0, cut=8.0,
+  nstlim=5000, dt=0.001, ioutfm=1,
+  ntr=1, restraint_wt=0.5, restraintmask='$large_mask',
+  ntpr=500, ntwx=500,
+ /

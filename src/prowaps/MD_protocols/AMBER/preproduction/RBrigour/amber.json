@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "revision": "built-in",
+  "description": "RBrigour preproduction protocol",
+  "steps": [
+    {
+      "id": "stage01",
+      "kind": "min",
+      "reference": "initial"
+    },
+    {
+      "id": "stage02",
+      "kind": "md",
+      "reference": "initial"
+    },
+    {
+      "id": "stage03",
+      "kind": "min",
+      "reference": "initial"
+    },
+    {
+      "id": "stage04",
+      "kind": "min",
+      "reference": "initial"
+    },
+    {
+      "id": "stage05",
+      "kind": "min",
+      "reference": null
+    },
+    {
+      "id": "stage06",
+      "kind": "md",
+      "reference": "stage05"
+    },
+    {
+      "id": "stage07",
+      "kind": "md",
+      "reference": "stage05"
+    },
+    {
+      "id": "stage08",
+      "kind": "md",
+      "reference": "stage05"
+    },
+    {
+      "id": "stage09",
+      "kind": "md",
+      "reference": null
+    },
+    {
+      "id": "stage10",
+      "kind": "md",
+      "reference": null,
+      "values": {
+        "nstlim": 500000
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# prowaps: dihedral (see prowaps.cpptraj.dihedral for the field list)
+# Load topology
+parm $top
+$trajin_lines
+dihedral dihedral_calc $sele1 $sele2 $sele3 $sele4 out $out $range360
+
+run
+quit

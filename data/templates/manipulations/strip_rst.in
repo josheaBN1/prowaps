@@ -1,0 +1,7 @@
+parm ../system_wb.prmtop
+trajin md_rst_DURATIONns_REPEAT.nc 
+strip :WAT,Na+,Cl- outprefix strip
+autoimage
+trajout strip.md_rst_DURATIONns_REPEAT.nc nobox
+go
+quit

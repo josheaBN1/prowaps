@@ -1,0 +1,7 @@
+parm strip.system_wb.prmtop
+trajin STRIP.NC START END 1   # frames START to END, step 1
+autoimage
+rms first @CA
+trajout NAME.nc netcdf
+go
+quit

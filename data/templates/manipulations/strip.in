@@ -1,0 +1,7 @@
+parm ../system_wb.prmtop
+trajin md.nc 
+strip :WAT,Na+,Cl- outprefix strip
+autoimage
+trajout strip.md.nc nobox
+go
+quit

@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --extra dev --extra plot --extra notebook
+      - run: uv run ruff check src tests --exclude '*.ipynb'
+      - run: uv run pytest -q
+      - run: uv build
+      - name: Install the wheel in a clean environment (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          uv venv .wheel-venv --python ${{ matrix.python }}
+          uv pip install --python .wheel-venv/bin/python dist/*.whl
+          .wheel-venv/bin/python -c "import importlib.resources; import prowaps; assert importlib.resources.files('prowaps.cpptraj_templates').joinpath('rmsd.in').is_file(); assert importlib.resources.files('prowaps').joinpath('MD_protocols', 'AMBER', 'build', 'tleap.in').is_file()"
+      - name: Install the wheel in a clean environment (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          uv venv .wheel-venv --python ${{ matrix.python }}
+          $wheel = (Get-ChildItem dist\*.whl | Select-Object -First 1).FullName
+          uv pip install --python .wheel-venv\Scripts\python.exe $wheel
+          & .wheel-venv\Scripts\python.exe -c "import importlib.resources; import prowaps; assert importlib.resources.files('prowaps.cpptraj_templates').joinpath('rmsd.in').is_file(); assert importlib.resources.files('prowaps').joinpath('MD_protocols', 'AMBER', 'build', 'tleap.in').is_file()"

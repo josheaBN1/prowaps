@@ -1,0 +1,14 @@
+# prowaps: system build.
+source leaprc.protein.ff14SB
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+sys = loadpdb 1qys_trdy.pdb
+
+solvateoct sys TIP3PBOX 10.0
+addions sys Na+ 0
+addions sys Cl- 0
+
+saveamberparm sys system.prmtop system.inpcrd
+savepdb sys system_solbox.pdb
+quit

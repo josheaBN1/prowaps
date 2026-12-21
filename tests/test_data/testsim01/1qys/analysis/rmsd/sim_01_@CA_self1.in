@@ -1,0 +1,8 @@
+# prowaps: RMSD (see prowaps.cpptraj.rmsd for the field list)
+parm /example-checkout/prowaps/tests/test_data/testsim01/1qys/build/system_renum.prmtop
+trajin /example-checkout/prowaps/tests/test_data/testsim01/1qys/sim_01/prod.nc
+autoimage
+reference /example-checkout/prowaps/tests/test_data/testsim01/1qys/sim_01/prod.nc 1
+rms rmsd_calc @CA out /example-checkout/prowaps/tests/test_data/testsim01/1qys/analysis/rmsd/sim_01_@CA_self1.dat mass
+run
+quit

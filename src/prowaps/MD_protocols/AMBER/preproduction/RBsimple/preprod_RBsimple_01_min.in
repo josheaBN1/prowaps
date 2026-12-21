@@ -1,0 +1,10 @@
+Roe & Brooks (2020) J. Chem. Phys. 153, 054123 -- "Simple" baseline, stage 1: unrestrained minimization
+The paper's own comparison baseline: 100 steps of unrestrained SD
+minimization, followed by 1 ns of NPT MD using the same settings as the
+full protocol's step 10 (see simple_02_md.in).
+ &cntrl
+  imin=1, ntx=1, irest=0,
+  maxcyc=100, ncyc=100,
+  cut=8.0,
+  ntpr=10,
+ /

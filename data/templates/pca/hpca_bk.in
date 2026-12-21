@@ -1,0 +1,40 @@
+
+# Holo trajectory
+parm  ../../../TFD-EE_holo/big_traj_concat/ren3_chainAB.pdb
+trajin ../../../TFD-EE_holo/big_traj_concat/strip_prot2.dcd
+
+strip !(@CA)
+rms first @CA
+average crdset AVG
+average average_Holo.pdb pdb
+createcrd TRJ
+run
+
+#creating covariance matrix and projecting
+# try with average and one without average
+crdaction TRJ rms ref AVG @CA
+crdaction TRJ matrix covar name holo_covar out holo_covar.dat @CA
+# Apo covariance matrix
+
+runanalysis diagmatrix holo_covar out holo_evecs.dat vecs 50 name eigenvec nmwiz nmwizvecs 10 nmwizfile holo-nma.nmd nmwizmask @CA
+
+runanalysis modes eigenval name eigenvec out holo_evalfrac.dat
+
+crdaction TRJ projection hPC modes eigenvec beg 1 end 3 @CA out proj_holo_hEvecs.dat
+hist hPC:2 hPC:3 bins 100 out hpca_FEL2-3.gnu name hPC23 free 300
+
+run
+
+readdata ./apo_evecs.dat name Evecs
+crdaction TRJ projection PC modes Evecs beg 1 end 3 @CA out proj_holo_aEvecs.dat
+run
+
+hist PC:1 bins 100 out hpca_hist_aEvecs.agr norm name hPC1
+hist PC:2 bins 100 out hpca_hist_aEvecs.agr norm name hPC2
+hist PC:3 bins 100 out hpca_hist_aEvecs.agr norm name hPC3
+
+run
+#2D histograms (open with gnuplot)
+
+quit
+

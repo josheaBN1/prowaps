@@ -1,0 +1,16 @@
+# prowaps: system build.
+source leaprc.protein.$ff
+source leaprc.gaff2
+source leaprc.water.$solvent_ff
+$ion_parameter_command
+$library_commands
+
+sys = loadpdb $pdb
+
+$solvation_command
+addions sys $ion1 0
+addions sys $ion2 0
+
+saveamberparm sys $out_prefix.prmtop $out_prefix.inpcrd
+savepdb sys $pdb_out
+quit

@@ -1,0 +1,7 @@
+parm strip.system_wb.prmtop
+trajin __NCNAME__.nc
+
+reference __NCNAME___avg.pdb
+
+# RMSD of all atoms in topology to reference
+rms reference __REFATS__ out __NCNAME___avg-rmsd__CENTMETH__.dat

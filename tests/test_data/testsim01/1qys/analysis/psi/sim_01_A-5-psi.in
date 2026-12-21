@@ -1,0 +1,8 @@
+# prowaps: dihedral (see prowaps.cpptraj.dihedral for the field list)
+# Load topology
+parm /example-checkout/prowaps/tests/test_data/testsim01/1qys/build/system_renum.prmtop
+trajin /example-checkout/prowaps/tests/test_data/testsim01/1qys/sim_01/prod.nc
+dihedral dihedral_calc :3@N :3@CA :3@C :4@N out /example-checkout/prowaps/tests/test_data/testsim01/1qys/analysis/psi/sim_01_A-5-psi.dat 
+
+run
+quit

@@ -1,0 +1,20 @@
+# Load concatenated trajectory
+parm strip.system_wb.prmtop
+trajin NC.NC 1 last 1 
+
+# Align, create average and coordinate information
+average crdset Avg # create average structure as a reference
+average NAME_avg.pdb pdb # save the average as PDB
+
+strip !(@CA) # strip to just alpha carbons
+rms first @CA
+average crdset Avgbb # create average structure as a reference
+average NAME_avgbb.pdb pdb # save the average as PDB
+createcrd Trj # create a dataset of coordinates called Trj
+run
+
+#creating covariance matrix and projecting
+crdaction Trj rms ref Avg @CA # Align each frame to the average structure to remove global rotations and translations
+crdaction Trj matrix covar name Covar_Mat @CA out pca_NAME_Covar-CAcart.dat # Generate the covariance matrix for atom positions
+
+projection modes EMODES.DAT out pca_NAME-Prjctn_EMODEORI-Emodes-CAcart-NVECSvecs.dat beg 1 end 3 @CA

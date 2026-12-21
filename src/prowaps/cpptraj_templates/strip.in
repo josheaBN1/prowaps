@@ -1,0 +1,7 @@
+# prowaps: strip solvent and ions
+parm $top
+trajin $traj
+strip $strip_mask outprefix $out_prefix
+trajout $out_traj netcdf
+run
+quit

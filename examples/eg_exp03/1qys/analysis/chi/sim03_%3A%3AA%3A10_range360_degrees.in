@@ -1,0 +1,14 @@
+# prowaps: dihedral (see prowaps.cpptraj.dihedral for the field list)
+# Load topology
+parm "/example-checkout/prowaps/examples/eg_exp03/1qys/build/system.prmtop"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/prod.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext1.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext2.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext3.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext4.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext5.nc"
+# selection converted from original-PDB numbering '::A:10' to cpptraj 1-indexed numbering
+dihedral dihedral_calc @114 @116 @118 @124 out "/example-checkout/prowaps/examples/eg_exp03/1qys/analysis/chi/sim03_::A:10_range360_degrees.dat" range360
+
+run
+quit

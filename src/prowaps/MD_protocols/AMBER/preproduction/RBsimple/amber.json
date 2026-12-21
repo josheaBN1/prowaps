@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "revision": "built-in",
+  "description": "RBsimple preproduction protocol",
+  "steps": [
+    {
+      "id": "stage01",
+      "kind": "min",
+      "reference": null
+    },
+    {
+      "id": "stage02",
+      "kind": "md",
+      "reference": null
+    }
+  ]
+}

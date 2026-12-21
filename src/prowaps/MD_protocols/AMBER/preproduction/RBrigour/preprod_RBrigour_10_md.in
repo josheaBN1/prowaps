@@ -1,0 +1,14 @@
+Roe & Brooks (2020) J. Chem. Phys. 153, 054123 -- step 10: final density stabilization (NPT)
+Run in increments until the density plateau criteria are satisfied (the
+paper's own automated detection isn't implemented here -- the step count
+below is a fixed, caller-supplied duration; the paper recommends running
+for at least 1 ns).
+ &cntrl
+  imin=0, ntx=5, irest=1,
+  temp0=$temp,
+  ntt=3, gamma_ln=5.0,
+  ntp=1, barostat=2,
+  ntb=2, ntc=2, ntf=2, iwrap=0, cut=8.0,
+  nstlim=$nstlim, dt=0.002, ioutfm=1,
+  ntpr=10000, ntwx=10000,
+ /

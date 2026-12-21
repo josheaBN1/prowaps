@@ -1,0 +1,13 @@
+Roe & Brooks (2020) J. Chem. Phys. 153, 054123 -- "Simple" baseline, stage 2: 1 ns NPT MD
+Same settings as the full protocol's step 10 (roe2020_10_md.in), fixed at
+1 ns rather than open-ended. Continues from stage 1 (a minimization -- no
+velocities to inherit), so fresh Maxwell-Boltzmann velocities are generated.
+ &cntrl
+  imin=0, ntx=1, irest=0,
+  tempi=300.0, temp0=300.0,
+  ntt=3, gamma_ln=5.0,
+  ntp=1, barostat=2,
+  ntb=2, ntc=2, ntf=2, iwrap=0, cut=8.0,
+  nstlim=500000, dt=0.002, ioutfm=1,
+  ntpr=10000, ntwx=10000,
+ /

@@ -1,0 +1,10 @@
+# Load topology
+parm __TOPO_PATH__
+
+# Load trajectory
+trajin __TRAJ_PATH__
+
+# Compute distances
+
+run
+quit

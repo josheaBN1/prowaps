@@ -1,0 +1,106 @@
+2026-09-11 16:37:22  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-11 16:37:45  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-11 16:37:45  pipeline_submitted  pipeline 'pipeline01' submitted as b4ac7ade9e204b5d93c450d3a548c1d2
+2026-09-11 16:37:45  pipeline_started  pipeline 'pipeline01' started
+2026-09-11 16:37:45  pdb_checked     checked ./test_pdbs/1qys.pdb: 25 edit instruction(s)
+2026-09-11 16:37:45  step            [pipeline01] CheckResidues [pre-processing] (0.00s) -- 25 edit instruction(s)
+2026-09-11 16:37:45  pdb_prepared    prepared 1 structure(s) with the fixed _trdy suffix
+2026-09-11 16:37:45  step            [pipeline01] PrepPdb4Tleap [pre-processing] (0.00s) -- 1 structure(s) prepared
+2026-09-11 16:37:46  system_built    1qys: built from 1qys_trdy.pdb (ff14SB/tip3p, oct box 10.0 A, Na+/Cl-)
+2026-09-11 16:37:46  step            [pipeline01] Tleap [pre-processing] (0.25s) -- 1 system(s) built
+2026-09-11 16:37:46  topology_renumbered  1qys: 92 residue(s) matched to the input structure, 5130 added by tleap numbered from 1094
+2026-09-11 16:37:46  step            [pipeline01] TopoRenum [pre-processing] (0.06s) -- 1 topology/topologies renumbered
+2026-09-11 16:37:46  sims_created    1qys: 3 new replicate(s) (sim_01, sim_02, sim_03)
+2026-09-11 16:40:04  md_stage        1qys/sim_01/simple_01_min: minimisation
+2026-09-11 16:40:04  md_stage        1qys/sim_01/simple_02_md: 1 ns -> simple_02_md.nc (50 frames @ 0.02 ns/frame)
+2026-09-11 16:44:51  md_stage        1qys/sim_01/prod: 2 ns -> prod.nc (100 frames @ 0.02 ns/frame)
+2026-09-11 16:44:51  analysis        1qys/sim_01: RMSD mask=@CA ref=self:1 -> sim_01_@CA_self1.dat (100 rows)
+2026-09-11 16:44:51  step            [pipeline01] RMSD [analysis] (0.07s) -- 1qys/sim_01:2ns
+2026-09-11 16:47:11  md_stage        1qys/sim_02/simple_01_min: minimisation
+2026-09-11 16:47:11  md_stage        1qys/sim_02/simple_02_md: 1 ns -> simple_02_md.nc (50 frames @ 0.02 ns/frame)
+2026-09-11 16:52:01  md_stage        1qys/sim_02/prod: 2 ns -> prod.nc (100 frames @ 0.02 ns/frame)
+2026-09-11 16:52:01  analysis        1qys/sim_02: RMSD mask=@CA ref=self:1 -> sim_02_@CA_self1.dat (100 rows)
+2026-09-11 16:52:01  step            [pipeline01] RMSD [analysis] (0.07s) -- 1qys/sim_02:2ns
+2026-09-11 16:54:21  md_stage        1qys/sim_03/simple_01_min: minimisation
+2026-09-11 16:54:21  md_stage        1qys/sim_03/simple_02_md: 1 ns -> simple_02_md.nc (50 frames @ 0.02 ns/frame)
+2026-09-11 16:59:10  md_stage        1qys/sim_03/prod: 2 ns -> prod.nc (100 frames @ 0.02 ns/frame)
+2026-09-11 16:59:10  analysis        1qys/sim_03: RMSD mask=@CA ref=self:1 -> sim_03_@CA_self1.dat (100 rows)
+2026-09-11 16:59:10  step            [pipeline01] RMSD [analysis] (0.06s) -- 1qys/sim_03:2ns
+2026-09-11 16:59:10  step            [pipeline01] Preprod [simulation/pre-production] (418.29s) -- preprod simple: 3 replicate(s)
+2026-09-11 16:59:10  step            [pipeline01] Production [simulation/production] (865.44s) -- 1 system(s), 3 replicate(s) x 2 ns
+2026-09-11 16:59:10  pipeline_finished  pipeline 'pipeline01' finished: 9 step(s)
+2026-09-12 18:06:41  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-12 18:06:41  analysis        1qys/sim_01: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_01_dihedral.dat (100 rows)
+2026-09-12 18:06:41  analysis        1qys/sim_02: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_02_dihedral.dat (100 rows)
+2026-09-12 18:06:41  analysis        1qys/sim_03: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_03_dihedral.dat (100 rows)
+2026-09-12 18:06:41  analysis        1qys/sim_01: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_01_dihedral.dat (100 rows)
+2026-09-12 18:06:41  analysis        1qys/sim_02: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_02_dihedral.dat (100 rows)
+2026-09-12 18:06:41  analysis        1qys/sim_03: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_03_dihedral.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_01: CHI residue=A:5 -> sim_01_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_02: CHI residue=A:5 -> sim_02_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_03: CHI residue=A:5 -> sim_03_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_01: PSI residue=A:5 -> sim_01_A-5-psi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_02: PSI residue=A:5 -> sim_02_A-5-psi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_03: PSI residue=A:5 -> sim_03_A-5-psi.dat (100 rows)
+2026-09-12 18:06:42  dihedral_range  3 replicate(s): 2 passed, 1 failed
+2026-09-12 18:06:42  pipeline_submitted  pipeline 'chi range' submitted as 58e10bfd070746549381eceb8824e8b6
+2026-09-12 18:06:42  pipeline_started  pipeline 'chi range' started
+2026-09-12 18:06:42  analysis        1qys/sim_01: CHI residue=A:5 -> sim_01_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_02: CHI residue=A:5 -> sim_02_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_03: CHI residue=A:5 -> sim_03_A-5-chi.dat (100 rows)
+2026-09-12 18:06:42  step            [chi range] Dihedral [analysis] (0.16s) -- 1qys/sim_01:100 frames, 1qys/sim_02:100 frames, 1qys/sim_03:100 frames
+2026-09-12 18:06:42  dihedral_range  3 replicate(s): 2 passed, 1 failed
+2026-09-12 18:06:42  step            [chi range] CheckDihedralRange [logic] (0.00s) -- passed: 1qys/sim_02, 1qys/sim_03; failed: 1qys/sim_01
+2026-09-12 18:06:42  analysis        1qys/sim_02: PSI residue=A:5 -> sim_02_A-5-psi.dat (100 rows)
+2026-09-12 18:06:42  analysis        1qys/sim_03: PSI residue=A:5 -> sim_03_A-5-psi.dat (100 rows)
+2026-09-12 18:06:42  step            [chi range] Dihedral [analysis] (0.12s) -- 1qys/sim_02:100 frames, 1qys/sim_03:100 frames
+2026-09-12 18:06:42  pipeline_finished  pipeline 'chi range' finished: 3 step(s)
+2026-09-12 18:07:03  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-12 18:07:03  analysis        1qys/sim_01: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_01_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_02: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_02_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_03_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_01: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_01_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_02: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_02_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_03_dihedral.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_01: CHI residue=A:5 -> sim_01_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_02: CHI residue=A:5 -> sim_02_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: CHI residue=A:5 -> sim_03_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_01: PSI residue=A:5 -> sim_01_A-5-psi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_02: PSI residue=A:5 -> sim_02_A-5-psi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: PSI residue=A:5 -> sim_03_A-5-psi.dat (100 rows)
+2026-09-12 18:07:03  dihedral_range  3 replicate(s): 2 passed, 1 failed
+2026-09-12 18:07:03  pipeline_submitted  pipeline 'chi range' submitted as fe13f69104504116a9f18d6a422c52bf
+2026-09-12 18:07:03  pipeline_started  pipeline 'chi range' started
+2026-09-12 18:07:03  analysis        1qys/sim_01: CHI residue=A:5 -> sim_01_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_02: CHI residue=A:5 -> sim_02_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: CHI residue=A:5 -> sim_03_A-5-chi.dat (100 rows)
+2026-09-12 18:07:03  step            [chi range] Dihedral [analysis] (0.15s) -- 1qys/sim_01:100 frames, 1qys/sim_02:100 frames, 1qys/sim_03:100 frames
+2026-09-12 18:07:03  dihedral_range  3 replicate(s): 2 passed, 1 failed
+2026-09-12 18:07:03  step            [chi range] CheckDihedralRange [logic] (0.00s) -- passed: 1qys/sim_02, 1qys/sim_03; failed: 1qys/sim_01
+2026-09-12 18:07:03  analysis        1qys/sim_02: PSI residue=A:5 -> sim_02_A-5-psi.dat (100 rows)
+2026-09-12 18:07:03  analysis        1qys/sim_03: PSI residue=A:5 -> sim_03_A-5-psi.dat (100 rows)
+2026-09-12 18:07:03  step            [chi range] Dihedral [analysis] (0.12s) -- 1qys/sim_02:100 frames, 1qys/sim_03:100 frames
+2026-09-12 18:07:03  pipeline_finished  pipeline 'chi range' finished: 3 step(s)
+2026-09-12 18:10:19  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-12 18:10:21  analysis        1qys/sim_01: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_01_dihedral.dat (100 rows)
+2026-09-12 18:10:21  analysis        1qys/sim_02: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_02_dihedral.dat (100 rows)
+2026-09-12 18:10:21  analysis        1qys/sim_03: DIHEDRAL masks=[':3@N', ':3@CA', ':3@CB', ':3@CG'] -> sim_03_dihedral.dat (100 rows)
+2026-09-12 18:15:42  experiment_open  opened experiment 'testsim01' at /example-checkout/prowaps/tests/test_data/testsim01
+2026-09-12 18:15:42  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_01_sim-3-CA-30-CA-136d241c-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:42  analysis        1qys/sim_02: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_02_sim-3-CA-30-CA-136d241c-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:42  analysis        1qys/sim_03: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_03_sim-3-CA-30-CA-136d241c-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:42  analysis        1qys/sim_01: DISTANCE masks=[':3@CA'] point=[0.0, 0.0, 0.0] -> sim_01_ca-to-origin-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:42  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_01_mass-imaged-intra-mass-image.dat (100 rows)
+2026-09-12 18:15:43  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] selector=ref-sim2 -> sim_01_against-sim2-ref-sim2-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] selector=refindex-1 -> sim_01_against-sim3-refindex-1-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] selector=reference -> sim_01_active-reference-reference-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  distance_range  3 replicate(s): 3 passed, 0 failed
+2026-09-12 18:15:43  pipeline_submitted  pipeline 'distance gate' submitted as 98cfb2516d084a2889e0c04158c620cb
+2026-09-12 18:15:43  pipeline_started  pipeline 'distance gate' started
+2026-09-12 18:15:43  analysis        1qys/sim_01: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_01_pipeline-distance-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  analysis        1qys/sim_02: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_02_pipeline-distance-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  analysis        1qys/sim_03: DISTANCE masks=[':3@CA', ':30@CA'] -> sim_03_pipeline-distance-intra-geom-noimage.dat (100 rows)
+2026-09-12 18:15:43  step            [distance gate] Distance [analysis] (0.07s) -- 1qys/sim_01:100 frames, 1qys/sim_02:100 frames, 1qys/sim_03:100 frames
+2026-09-12 18:15:43  distance_range  3 replicate(s): 3 passed, 0 failed
+2026-09-12 18:15:43  step            [distance gate] CheckDistanceRange [logic] (0.00s) -- passed: 1qys/sim_01, 1qys/sim_02, 1qys/sim_03; failed: none
+2026-09-12 18:15:43  pipeline_finished  pipeline 'distance gate' finished: 2 step(s)

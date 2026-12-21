@@ -1,0 +1,7 @@
+# prowaps: distance (ordinary distance modes)
+parm /example-checkout/prowaps/tests/test_data/testsim01/1qys/build/system_renum.prmtop
+trajin /example-checkout/prowaps/tests/test_data/testsim01/1qys/sim_03/prod.nc
+
+distance distance_calc :3@CA :5@CA  out /example-checkout/prowaps/tests/0912_distance/outputs/replicas/sim_03-ca-distance.dat geom noimage
+run
+quit

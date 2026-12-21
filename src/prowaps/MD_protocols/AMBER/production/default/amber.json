@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "revision": "built-in",
+  "description": "Default production protocol",
+  "steps": [
+    {
+      "id": "stage01",
+      "kind": "md",
+      "reference": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Load topology
+parm strip.system_wb.prmtop
+
+# Load trajectory
+trajin __IN__.nc
+
+# Output specified frames
+trajout __OUT__.nc onlyframes __FRAMES__
+

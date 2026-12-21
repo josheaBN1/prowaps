@@ -1,0 +1,9 @@
+{
+  "layout_version": 5,
+  "experiment_name": "eg_exp03",
+  "ion1": "Na+",
+  "ion2": "Cl-",
+  "temp": 300.0,
+  "ntwx": 10000,
+  "timestep_ps": 0.002
+}

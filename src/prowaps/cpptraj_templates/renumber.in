@@ -1,0 +1,6 @@
+# prowaps: bake author residue numbering and chain IDs into a topology.
+# Numeric topology selections remain positional; this script restores the
+# original residue metadata used by high-level build artifacts.
+parm $top
+$commands
+parmwrite out $out

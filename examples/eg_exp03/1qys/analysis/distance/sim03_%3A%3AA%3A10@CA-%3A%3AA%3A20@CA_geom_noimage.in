@@ -1,0 +1,13 @@
+# prowaps: distance (ordinary distance modes)
+parm "/example-checkout/prowaps/examples/eg_exp03/1qys/build/system.prmtop"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/prod.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext1.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext2.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext3.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext4.nc"
+trajin "/example-checkout/prowaps/examples/eg_exp03/1qys/sim03/ext5.nc"
+
+# selection converted from original-PDB numbering ['::A:10@CA', '::A:20@CA'] to cpptraj 1-indexed numbering
+distance distance_calc :8@CA :18@CA  out "/example-checkout/prowaps/examples/eg_exp03/1qys/analysis/distance/sim03_::A:10@CA-::A:20@CA_geom_noimage.dat" geom noimage
+run
+quit

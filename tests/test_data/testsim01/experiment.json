@@ -1,0 +1,10 @@
+{
+  "layout_version": 3,
+  "experiment_name": "testsim01",
+  "temp": 300.0,
+  "ion1": "Na+",
+  "ion2": "Cl-",
+  "ntwx": 10000,
+  "timestep_ps": 0.002,
+  "protocol": "simple"
+}

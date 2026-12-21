@@ -1,0 +1,9 @@
+# Load targets
+
+# Align the targets
+rms
+
+# Get mean atom positions
+average _OUTPATH_ _RESATMSTR_sorted_dict_min
+go
+quit

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "revision": "8dd3c4973f92480db59c62a6e98ab617",
+  "description": "test production protocol",
+  "steps": [
+    {
+      "id": "stage01",
+      "kind": "md",
+      "reference": null
+    }
+  ]
+}

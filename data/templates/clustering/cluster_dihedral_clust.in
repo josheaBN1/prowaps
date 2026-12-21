@@ -1,0 +1,7 @@
+parm strip.system_wb.prmtop
+trajin __NCSIM__.nc 1 last 1
+
+clusterdihedral dihedralfile __ATLIST__ out __NAME___clust_out.txt clusterinfo __NAME___clust_info.txt
+
+go
+quit

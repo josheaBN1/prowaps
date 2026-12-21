@@ -1,0 +1,6 @@
+parm strip.system_wb.prmtop
+trajin strip.md.nc
+reference _REFPATH_ [ref]
+rmsd RMSD _RESATMSTR_ reference _RESATMSTR_ out _DATPATH_
+go
+quit

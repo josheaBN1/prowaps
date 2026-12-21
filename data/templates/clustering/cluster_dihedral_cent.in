@@ -1,0 +1,8 @@
+# Load topology
+parm strip.system_wb.prmtop
+
+# Load trajectory
+trajin __NCNAME__.nc
+
+# Output specified frames
+trajout __NCNAME___cent__CENTMETH__.pdb pdb onlyframes __CFRAME__

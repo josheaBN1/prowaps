@@ -1,0 +1,7 @@
+parm strip.system_wb.prmtop
+trajin strip.md.nc
+trajin strip.md_rst_DURATIONns_REPEAT.nc
+reference _REF_ [ref]
+rmsd :_PRO_STA_-_PRO_TER_@CA [ref] out anal_rmsd_rst__DURATIONns___REPEAT___SUFFIX_.dat
+go
+quit

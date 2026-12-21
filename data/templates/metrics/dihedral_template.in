@@ -1,0 +1,12 @@
+# Load topology
+parm __TOPO_PATH__
+
+# Load trajectory
+trajin __TRAJ_PATH__
+
+# Compute dihedral angles
+dihedral __DIHE_NAME__ __MASK1__ __MASK2__ __MASK3__ __MASK4__ out __OUT_PATH__.dat
+
+run
+quit
+

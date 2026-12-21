@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "revision": "0fc148ab5ef542cbaa3dab494f5c3895",
+  "description": "test preproduction protocol",
+  "steps": [
+    {
+      "id": "64ae35fcce274478997b8115b43dfd20",
+      "kind": "min",
+      "reference": "initial"
+    },
+    {
+      "id": "7dad6e9a56a147c1ba65aa6ef5dbb8f5",
+      "kind": "min",
+      "reference": "previous"
+    },
+    {
+      "id": "8245229e9401418fa3b782974588b5f2",
+      "kind": "min",
+      "reference": "previous"
+    },
+    {
+      "id": "627fd9433dff48869e865ae378344c4c",
+      "kind": "min",
+      "reference": "7dad6e9a56a147c1ba65aa6ef5dbb8f5"
+    }
+  ]
+}

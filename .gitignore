@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+!/examples/eg_exp03/1qys/build/
+/examples/eg_exp03/1qys/build/*
+!/examples/eg_exp03/1qys/build/1qys_trdy.pdb
+!/examples/eg_exp03/1qys/build/system.inpcrd
+!/examples/eg_exp03/1qys/build/system.leap.log
+!/examples/eg_exp03/1qys/build/system.pdb
+!/examples/eg_exp03/1qys/build/system.prmtop
+!/examples/eg_exp03/1qys/build/system.tleap.in
+!/src/prowaps/MD_protocols/AMBER/build/
+/src/prowaps/MD_protocols/AMBER/build/*
+!/src/prowaps/MD_protocols/AMBER/build/tleap.in

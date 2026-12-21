@@ -1,0 +1,41 @@
+# Apo trajectory
+parm ../../rep1/strip.c4.prmtop 
+trajin ../strip_prot2.dcd 1 30000 1 
+
+# Apo trajectory
+strip !(@CA)
+#strip !@CA,C,O,N
+rms first @CA
+average crdset AVG
+average average_Apo.pdb pdb
+createcrd TRJ
+run
+
+#creating covariance matrix and projecting
+# try with average and one without average
+crdaction TRJ rms ref AVG @CA
+
+# Apo covariance matrix
+crdaction TRJ matrix covar name apo_covar out apo_covar.dat @CA
+
+runanalysis diagmatrix apo_covar out apo_evecs.dat vecs 50 name Evecs nmwiz nmwizvecs 10 nmwizfile apo-nma.nmd nmwizmask @CA
+runanalysis modes eigenval name Evecs out evalfrac.dat
+
+
+crdaction TRJ projection aPC modes Evecs beg 1 end 3 @CA out proj_apo_aEvecs.dat
+#this number changes depending on the number of frames in your system
+
+run
+
+#2D histograms (open with gnuplot)
+hist aPC:1 bins 100 out apca_hist.agr norm name aPC1
+hist aPC:2 bins 100 out apca_hist.agr norm name aPC2
+hist aPC:3 bins 100 out apca_hist.agr norm name aPC3
+
+run
+
+#2D histograms (open with gnuplot)
+
+
+quit
+        

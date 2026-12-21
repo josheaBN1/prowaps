@@ -1,0 +1,6 @@
+Minimisation
+ &cntrl
+  imin=1, maxcyc=$maxcyc, ncyc=$ncyc,
+  cut=10.0, ntb=1, ntp=0,
+  ntpr=100, ntwx=0,
+ /

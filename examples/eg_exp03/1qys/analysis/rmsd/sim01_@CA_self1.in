@@ -1,0 +1,13 @@
+# prowaps: RMSD (see prowaps.cpptraj.rmsd for the field list)
+parm /example-checkout/prowaps/examples/eg_exp03/1qys/build/system.prmtop
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/prod.nc
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/ext1.nc
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/ext2.nc
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/ext3.nc
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/ext4.nc
+trajin /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/ext5.nc
+autoimage
+reference /example-checkout/prowaps/examples/eg_exp03/1qys/sim01/prod.nc 1
+rms rmsd_calc @CA out /example-checkout/prowaps/examples/eg_exp03/1qys/analysis/rmsd/sim01_@CA_self1.dat mass
+run
+quit

@@ -1,0 +1,12 @@
+Roe & Brooks (2020) J. Chem. Phys. 153, 054123 -- step 9: unrestrained relaxation (NPT)
+Timestep switches to 2 fs here, as specified by the paper (every earlier MD
+stage used 1 fs). No restraints.
+ &cntrl
+  imin=0, ntx=5, irest=1,
+  temp0=$temp,
+  ntt=3, gamma_ln=5.0,
+  ntp=1, barostat=2,
+  ntb=2, ntc=2, ntf=2, iwrap=0, cut=8.0,
+  nstlim=5000, dt=0.002, ioutfm=1,
+  ntpr=500, ntwx=500,
+ /

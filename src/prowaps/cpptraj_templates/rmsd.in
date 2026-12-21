@@ -1,0 +1,8 @@
+# prowaps: RMSD (see prowaps.cpptraj.rmsd for the field list)
+parm $top
+$trajin_lines
+autoimage
+$ref_line
+rms rmsd_calc $sele out $out mass
+run
+quit

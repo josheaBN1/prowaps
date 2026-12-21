@@ -1,0 +1,14 @@
+test preproduction protocol
+ &cntrl
+  imin=1,
+  ntmin=1,
+  maxcyc=123,
+  ncyc=123,
+  drms=0.0001,
+  ntb=1,
+  cut=3,
+  ntr=1,
+  restraint_wt=1.0,
+  restraintmask=':1-100@CA',
+  ntpr=1000,
+ /

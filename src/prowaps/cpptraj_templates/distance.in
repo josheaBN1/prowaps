@@ -1,0 +1,7 @@
+# prowaps: distance (ordinary distance modes)
+parm $top
+$trajin_lines
+$reference_lines
+distance distance_calc $distance_target $reference_selector out $out $geom $noimage
+run
+quit

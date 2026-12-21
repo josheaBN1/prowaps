@@ -1,0 +1,10 @@
+# Load targets
+
+# Load ref
+parm _REFPATH_ [ref]
+reference _REFPATH_ parm [ref]
+
+# Run RMSD
+rmsd RMSD _RESATMSTR_ reference _RESATMSTR_ out _DATPATH_
+go
+quit
